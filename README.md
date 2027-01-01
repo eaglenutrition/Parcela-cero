@@ -5,6 +5,6 @@ Juego de disparos en primera persona para el navegador, original y liviano: pens
 **Jugar:** https://eaglenutrition.github.io/Parcela-cero/
 
 - `index.html`: el juego completo en un solo archivo. Se puede instalar como aplicación desde Chrome o Edge.
-- Versión publicada: 14.25. Para jugar juntos, todos deben abrir la misma versión.
+- Versión publicada: 14.26. Para jugar juntos, todos deben abrir la misma versión.
 
 Motor: three.js. Conexión entre jugadores: PeerJS (WebRTC). Texturas y grabaciones con licencia CC0.
